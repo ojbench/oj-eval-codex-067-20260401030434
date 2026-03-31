@@ -1,0 +1,9 @@
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
+build/
+.DS_Store
+.vscode/
+.idea/
